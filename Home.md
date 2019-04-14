@@ -1,1 +1,1 @@
-Welcome to the textos-de-la-c-tedra wiki!
+Bienvenidos. Textos-de-la-cátedra 
